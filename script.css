@@ -1,0 +1,54 @@
+*{
+    box-sizing:border-box;
+    text-indent: 30px;
+}
+h1{
+ text-align: center;
+    color: black;
+    position:fixed;
+    left: 500px;
+    
+}
+body{
+    background: linear-gradient(to right, rgb(167, 166, 221), rgb(255, 182, 182));
+    height: 1200px;
+    
+}
+.container{
+    border: 5px solid rgb(209, 31, 31);
+    border-radius:20px;
+    top: 100px;
+    margin: 20px;
+    height: 640px;
+    width: 1200px;
+    position:relative;
+    left: 50px;
+}
+.box{
+    border: 5px solid rgb(209, 20, 20);
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+    height: 160px;
+    width: 550px;
+    position: relative;
+}
+.box2{
+    bottom: 180px;
+    left: 600px;
+    
+}
+.box3{ 
+    height: 220px;
+    bottom: 180px;
+}
+.box4{
+    height: 220px;
+    bottom: 420px;
+    left: 600px;
+}
+.box5{
+    bottom: 420px;
+    width: 1150px;
+    text-align: center;
+}
